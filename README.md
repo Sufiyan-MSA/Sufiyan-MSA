@@ -17,7 +17,7 @@ I'm active in open source and contribute whenever I can.
     <td width="33%" align="center" valign="top">
       <br/>
       <a href="https://github.com/meta/astryx/pull/13387"><img src="https://github.com/meta.png?size=128" width="48" height="48" alt="Meta / Astryx" /></a><br/>
-      <b>Meta / Astryx</b><br/>
+      <b>Meta</b><br/>
       <sub>Performance</sub><br/><br/>
       <a href="https://github.com/meta/astryx/pull/13387"><b>Improved component mount and scroll-hook performance</b></a><br/><br/>
       <a href="https://github.com/meta/astryx/pull/13387"><img src="https://img.shields.io/badge/PR%20%2313387-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13387 · Merged" /></a><br/>
