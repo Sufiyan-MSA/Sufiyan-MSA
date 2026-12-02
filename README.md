@@ -1,8 +1,9 @@
 <h1>👋 Hi, I'm Mohammed Sufiyan Ahmed</h1><p>
-  <a href="https://gitranks.com/profile/Sufiyan-MSA">
-    <img align="right" src="https://img.shields.io/badge/GitRanks-%E2%98%85%20Elite%201%20%C2%B7%20Top%202.6%25-C2185B?style=flat-square&amp;labelColor=343A40" alt="GitRanks Elite 1 - Top 2.6%" width="245" height="32" />
-  </a>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;background=00000000&amp;vCenter=true&amp;width=550&amp;height=32&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor" alt="Professional Titles" width="480" height="32" />
+  <a href="https://gitranks.com/profile/Sufiyan-MSA"><img align="right" src="https://img.shields.io/badge/GitRanks-%E2%98%85%20Elite%201%20%C2%B7%20Top%202.6%25-C2185B?style=flat-square&amp;labelColor=343A40" alt="GitRanks Elite 1 - Top 2.6%" width="245" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=0D1117FF" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=FFFFFFFF" alt="Professional Titles" width="480" />
+  </picture>
 </p><hr/><table width="100%">
 <tr>
 <td width="52%" valign="middle"><h2>👨‍💻 About Me</h2>I work across full-stack development, cloud infrastructure, automation, and applied AI.I enjoy building systems that scale and experimenting with ideas in software, machine learning, and distributed systems.
