@@ -4,16 +4,36 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=0D1117FF" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=FFFFFFFF" alt="Professional Titles" width="480" />
   </picture>
-</p><hr/><table width="100%">
-<tr>
-<td width="52%" valign="middle"><h2>👨‍💻 About Me</h2>I work across full-stack development, cloud infrastructure, automation, and applied AI.I enjoy building systems that scale and experimenting with ideas in software, machine learning, and distributed systems.
 
-I've built AI platforms, multi-agent systems, RAG applications, workflow engines, cloud-native microservices, and full-stack applications.
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h2>👨‍💻 About Me</h2>
+      <p>
+        I work across full-stack development, cloud infrastructure,
+        automation, and applied AI. I enjoy building systems that
+        scale and experimenting with ideas in software, machine
+        learning, and distributed systems.
+      </p>
+      <p>
+        I've built AI platforms, multi-agent systems, RAG
+        applications, workflow engines, cloud-native
+        microservices, and full-stack applications.
+      </p>
+      <p>
+        I'm active in open source and contribute whenever I can.
+      </p>
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <img
+        src="https://raw.githubusercontent.com/Sufiyan-MSA/Sufiyan-MSA/main/Sufiyan_gif.gif"
+        alt="Mohammed Sufiyan Ahmed Coding Animation"
+        width="330"
+      />
+    </td>
+  </tr>
+</table>
 
-I'm active in open source and contribute whenever I can.
-</td>
-<td width="48%" align="center" valign="middle"><img src="https://raw.githubusercontent.com/Sufiyan-MSA/Sufiyan-MSA/main/Sufiyan_gif.gif" alt="Mohammed Sufiyan Ahmed Coding Animation" width="300" /></td>
-</tr>
 </table><h2>🌟 Featured Open Source Contributions</h2><table width="100%" align="center">
   <tr>
     <td width="33%" align="center" valign="top">
