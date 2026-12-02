@@ -1,10 +1,17 @@
-<h1>👋 Hi, I'm Mohammed Sufiyan Ahmed</h1><p>
-  <img src="https://readme-typing-svg.demolab.com?size=28&duration=3000&pause=800&color=1E90FF&left=true&vCenter=true&width=650&lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor" />
-</p><table width="100%">
+<h1>👋 Hi, I'm Mohammed Sufiyan Ahmed</h1><table width="100%">
+  <tr>
+    <td width="65%" align="left" valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;left=true&amp;vCenter=true&amp;width=460&amp;height=45&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor" alt="Professional Titles" />
+    </td>
+    <td width="35%" align="right" valign="middle">
+      <a href="https://gitranks.com/profile/Sufiyan-MSA">
+        <img src="https://img.shields.io/badge/GitRanks-%E2%98%85%20Elite%201%20%C2%B7%20Top%202.6%25-C2185B?style=flat-square&amp;labelColor=343A40" height="25" alt="GitRanks Elite 1 - Top 2.6%" />
+      </a>
+    </td>
+  </tr>
+</table><table width="100%">
 <tr>
-<td width="52%" valign="middle"><h2>👨‍💻 About Me</h2>I work across full-stack development, cloud infrastructure, automation, and applied AI.
-
-I enjoy building systems that scale and experimenting with ideas in software, machine learning, and distributed systems.
+<td width="52%" valign="middle"><h2>👨‍💻 About Me</h2>I work across full-stack development, cloud infrastructure, automation, and applied AI.I enjoy building systems that scale and experimenting with ideas in software, machine learning, and distributed systems.
 
 I've built AI platforms, multi-agent systems, RAG applications, workflow engines, cloud-native microservices, and full-stack applications.
 
