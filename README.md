@@ -3,9 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=0D1117FF" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=28&amp;duration=3000&amp;pause=800&amp;color=1E90FF&amp;vCenter=true&amp;width=550&amp;height=36&amp;lines=Software+Development+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Generative+AI+%26+LLMs;Cloud+%26+DevOps;Open+Source+Contributor&amp;background=FFFFFFFF" alt="Professional Titles" width="480" />
-  </picture>
-
-<table width="100%">
+  </picture><table width="100%">
   <tr>
     <td width="55%" valign="top">
       <h2>👨‍💻 About Me</h2>
@@ -32,8 +30,6 @@
       />
     </td>
   </tr>
-</table>
-
 </table><h2>🌟 Featured Open Source Contributions</h2><table width="100%" align="center">
   <tr>
     <td width="33%" align="center" valign="top">
@@ -56,6 +52,17 @@
     </td>
     <td width="33%" align="center" valign="top">
       <br/>
+      <a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://cdn.simpleicons.org/swift/F05138" width="48" height="48" alt="Swift" /></a><br/>
+      <b>Swift</b><br/>
+      <sub>Programming Language / Compiler</sub><br/><br/>
+      <a href="https://github.com/swiftlang/swift/pull/95242"><b>SILGen: Reabstract a noncopyable value in place for an inout access</b></a><br/><br/>
+      <a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://img.shields.io/badge/PR%20%2395242-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #95242 · Merged" /></a><br/>
+      <br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br/>
       <a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://github.com/eclipse-theia.png?size=128" width="48" height="48" alt="Eclipse Theia" /></a><br/>
       <b>Eclipse Theia</b><br/>
       <sub>Developer tooling</sub><br/><br/>
@@ -63,8 +70,6 @@
       <a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://img.shields.io/badge/PR%20%2318294-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #18294 · Merged" /></a><br/>
       <br/>
     </td>
-  </tr>
-  <tr>
     <td width="33%" align="center" valign="top">
       <br/>
       <a href="https://github.com/element-hq/synapse/pull/20207"><img src="https://github.com/element-hq.png?size=128" width="48" height="48" alt="Element / Synapse" /></a><br/>
@@ -81,15 +86,6 @@
       <sub>Security documentation</sub><br/><br/>
       <a href="https://github.com/OWASP/CheatSheetSeries/pull/2410"><b>Fixed XXE documentation links and .NET formatting</b></a><br/><br/>
       <a href="https://github.com/OWASP/CheatSheetSeries/pull/2410"><img src="https://img.shields.io/badge/PR%20%232410-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2410 · Merged" /></a><br/>
-      <br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/openfoodfacts/smooth-app/pull/7880"><img src="https://github.com/openfoodfacts.png?size=128" width="48" height="48" alt="OpenFoodFacts" /></a><br/>
-      <b>OpenFoodFacts</b><br/>
-      <sub>Application development</sub><br/><br/>
-      <a href="https://github.com/openfoodfacts/smooth-app/pull/7880"><b>Fixed nutrition facts and ingredients on Health tab</b></a><br/><br/>
-      <a href="https://github.com/openfoodfacts/smooth-app/pull/7880"><img src="https://img.shields.io/badge/PR%20%237880-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #7880 · Merged" /></a><br/>
       <br/>
     </td>
   </tr>
