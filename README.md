@@ -1,3 +1,4 @@
+
 <h1>👋 Hi, I'm Mohammed Sufiyan Ahmed</h1><p>
   <a href="https://gitranks.com/profile/Sufiyan-MSA"><img align="right" src="https://img.shields.io/badge/GitRanks-%E2%98%85%20Elite%204%20%C2%B7%20Top%201.6%25-C2185B?style=flat-square&amp;labelColor=343A40" alt="GitRanks Elite 4 - Top 1.6%" width="245" /></a>
   <picture>
@@ -30,66 +31,72 @@
       />
     </td>
   </tr>
-</table><h2>🌟 Featured Open Source Contributions</h2><table width="100%" align="center">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/meta/astryx/pull/13387"><img src="https://github.com/meta.png?size=128" width="48" height="48" alt="Meta / Astryx" /></a><br/>
-      <b>Meta</b><br/>
-      <sub>Performance</sub><br/><br/>
-      <a href="https://github.com/meta/astryx/pull/13387"><b>Improved component mount and scroll-hook performance</b></a><br/><br/>
-      <a href="https://github.com/meta/astryx/pull/13387"><img src="https://img.shields.io/badge/PR%20%2313387-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13387 · Merged" /></a><br/>
-      <br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><img src="https://github.com/NVIDIA.png?size=128" width="48" height="48" alt="NVIDIA" /></a><br/>
-      <b>NVIDIA</b><br/>
-      <sub>AI / ML</sub><br/><br/>
-      <a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><b>Added points-to-embedding task</b></a><br/><br/>
-      <a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><img src="https://img.shields.io/badge/PR%20%232428-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2428 · Merged" /></a><br/>
-      <br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://cdn.simpleicons.org/swift/F05138" width="48" height="48" alt="Swift" /></a><br/>
-      <b>Swift</b><br/>
-      <sub>Programming Language / Compiler</sub><br/><br/>
-      <a href="https://github.com/swiftlang/swift/pull/95242"><b>SILGen: Reabstract a noncopyable value in place for an inout access</b></a><br/><br/>
-      <a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://img.shields.io/badge/PR%20%2395242-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #95242 · Merged" /></a><br/>
-      <br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://github.com/eclipse-theia.png?size=128" width="48" height="48" alt="Eclipse Theia" /></a><br/>
-      <b>Eclipse Theia</b><br/>
-      <sub>Developer tooling</sub><br/><br/>
-      <a href="https://github.com/eclipse-theia/theia/pull/18294"><b>Improved AI search-limit feedback</b></a><br/><br/>
-      <a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://img.shields.io/badge/PR%20%2318294-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #18294 · Merged" /></a><br/>
-      <br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/element-hq/synapse/pull/20207"><img src="https://github.com/element-hq.png?size=128" width="48" height="48" alt="Element / Synapse" /></a><br/>
-      <b>Element / Synapse</b><br/>
-      <sub>CI / Automation</sub><br/><br/>
-      <a href="https://github.com/element-hq/synapse/pull/20207"><b>Fixed Schema Diff CI for forked PRs</b></a><br/><br/>
-      <a href="https://github.com/element-hq/synapse/pull/20207"><img src="https://img.shields.io/badge/PR%20%2320207-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #20207 · Merged" /></a><br/>
-      <br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://github.com/OWASP/CheatSheetSeries/pull/2410"><img src="https://github.com/OWASP.png?size=128" width="48" height="48" alt="OWASP" /></a><br/>
-      <b>OWASP</b><br/>
-      <sub>Security documentation</sub><br/><br/>
-      <a href="https://github.com/OWASP/CheatSheetSeries/pull/2410"><b>Fixed XXE documentation links and .NET formatting</b></a><br/><br/>
-      <a href="https://github.com/OWASP/CheatSheetSeries/pull/2410"><img src="https://img.shields.io/badge/PR%20%232410-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2410 · Merged" /></a><br/>
-      <br/>
-    </td>
-  </tr>
-</table><h2>🖥️ Languages and Tools</h2><table width="100%">
+</table>
+<h2>🌟 Featured Open Source Contributions</h2>
+<table width="100%" align="center">
+<tr>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/meta/astryx/pull/13387"><img src="https://github.com/meta.png?size=128" width="48" height="48" alt="Meta" /></a><br/>
+<b>Meta</b><br/>
+<sub>Performance</sub><br/><br/>
+<a href="https://github.com/meta/astryx/pull/13387"><b>Improved component mount and<br/>scroll-hook performance</b></a><br/><br/>
+<a href="https://github.com/meta/astryx/pull/13387"><img src="https://img.shields.io/badge/PR%20%2313387-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #13387 · Merged" /></a><br/>
+<br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><img src="https://github.com/NVIDIA.png?size=128" width="48" height="48" alt="NVIDIA" /></a><br/>
+<b>NVIDIA</b><br/>
+<sub>AI / ML</sub><br/><br/>
+<a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><b>Added points-to-embedding task</b></a><br/>&nbsp;<br/><br/>
+<a href="https://github.com/NVIDIA/TensorRT-Model-Connect/pull/2428"><img src="https://img.shields.io/badge/PR%20%232428-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #2428 · Merged" /></a><br/>
+<br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://cdn.simpleicons.org/swift/F05138" width="48" height="48" alt="Swift" /></a><br/>
+<b>Swift</b><br/>
+<sub>Programming Language / Compiler</sub><br/><br/>
+<a href="https://github.com/swiftlang/swift/pull/95242"><b>SILGen: Reabstract a noncopyable<br/>value in place for an inout access</b></a><br/><br/>
+<a href="https://github.com/swiftlang/swift/pull/95242"><img src="https://img.shields.io/badge/PR%20%2395242-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #95242 · Merged" /></a><br/>
+<br/>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://github.com/eclipse-theia.png?size=128" width="48" height="48" alt="Eclipse Theia" /></a><br/>
+<b>Eclipse Theia</b><br/>
+<sub>Developer tooling</sub><br/><br/>
+<a href="https://github.com/eclipse-theia/theia/pull/18294"><b>Improved AI search-limit feedback</b></a><br/>&nbsp;<br/><br/>
+<a href="https://github.com/eclipse-theia/theia/pull/18294"><img src="https://img.shields.io/badge/PR%20%2318294-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #18294 · Merged" /></a><br/>
+<sub>&nbsp;</sub><br/>
+<br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/element-hq/synapse/pull/20207"><img src="https://github.com/element-hq.png?size=128" width="48" height="48" alt="Element / Synapse" /></a><br/>
+<b>Element / Synapse</b><br/>
+<sub>CI / Automation</sub><br/><br/>
+<a href="https://github.com/element-hq/synapse/pull/20207"><b>Fixed Schema Diff CI for forked PRs</b></a><br/>&nbsp;<br/><br/>
+<a href="https://github.com/element-hq/synapse/pull/20207"><img src="https://img.shields.io/badge/PR%20%2320207-Merged-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="PR #20207 · Merged" /></a><br/>
+<sub>&nbsp;</sub><br/>
+<br/>
+</td>
+<td width="33%" align="center" valign="top">
+<br/>
+<a href="https://github.com/pyrefly-org/pyrefly/commit/2422b63235aeb419eca49cb6e4d4349c9fc93099"><img src="https://github.com/pyrefly-org.png?size=128" width="48" height="48" alt="Pyrefly" /></a><br/>
+<b>Pyrefly (Meta)</b><br/>
+<sub>Python Type Checker</sub><br/><br/>
+<a href="https://github.com/pyrefly-org/pyrefly/commit/2422b63235aeb419eca49cb6e4d4349c9fc93099"><b>Fixed TypedDict inference for unpacked dicts</b></a><br/><br/>
+<a href="https://github.com/pyrefly-org/pyrefly/commit/2422b63235aeb419eca49cb6e4d4349c9fc93099"><img src="https://img.shields.io/badge/Commit-2422b63-8250DF?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Commit 2422b63" /></a><br/>
+<sub>PR closed; my commit merged via Meta bot</sub><br/>
+<br/>
+</td>
+</tr>
+</table>
+<h2>🖥️ Languages and Tools</h2><table width="100%">
 <tr>
 <td valign="top" width="24%" align="center" style="border-right: 1px solid #e1e4e8;"><font color="#0366d6">Languages</font>
 <table align="center"><tr>
